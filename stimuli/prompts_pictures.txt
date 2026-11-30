@@ -1,0 +1,61 @@
+Промпты для генерации 18 иллюстраций (условие «текст + картинка»).
+Генерируйте все картинки в одном инструменте и одном стиле. Сохраняйте как
+stimuli/pictures/picture_XX.png (4:3, например 1000x750), заменяя заглушки.
+ПРОВЕРКА каждой картинки: (1) ровно N деталей для счёта, (2) нужная деталь нужного цвета,
+остальное серое/белое, (3) деталь видна в нужном месте, (4) аппарат смотрит вправо,
+(5) на картинке нет никакого текста. Если хоть одно не выполнено — перегенерировать.
+
+picture_01.png — «Кварц-2»: 6 (колёса), солнечные панели — оранжевый, камера — сзади
+Realistic 3D illustration of a fictional lunar rover, seen from the side and facing right, in a grey lunar surface with craters setting. It has exactly 6 clearly visible, separate wheels. Its solar panels are bright orange; all other parts of the device are neutral light grey and white. A clearly visible camera is mounted on the rear (the left side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_02.png — «Вега»: 4 (винты), корпус — жёлтый, антенна — снизу
+Realistic 3D illustration of a fictional Mars helicopter drone, seen from the side and facing right, in a red Martian canyon setting. It has exactly 4 clearly visible, separate propellers. Its body is bright yellow; all other parts of the device are neutral light grey and white. A clearly visible antenna is mounted on the underside (bottom) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_03.png — «Лира»: 3 (манипуляторы), корпус — красный, прожектор — сверху
+Realistic 3D illustration of a fictional deep-sea submersible, seen from the side and facing right, in a dark deep ocean setting. It has exactly 3 clearly visible, separate robotic arms. Its body is bright red; all other parts of the device are neutral light grey and white. A clearly visible searchlight is mounted on the top of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_04.png — «Тритон»: 8 (ноги), ноги — синий, радар — спереди
+Realistic 3D illustration of a fictional desert walking scout robot, seen from the side and facing right, in a sand dunes setting. It has exactly 8 clearly visible, separate legs. Its legs are bright dark blue; all other parts of the device are neutral light grey and white. A clearly visible radar dish is mounted on the front (the right side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_05.png — «Борей»: 5 (камеры), корпус — розовый, термощуп — снизу
+Realistic 3D illustration of a fictional volcano research robot, seen from the side and facing right, in a volcanic slope with glowing lava setting. It has exactly 5 clearly visible, separate cameras. Its body is bright pink; all other parts of the device are neutral light grey and white. A clearly visible temperature probe is mounted on the underside (bottom) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_06.png — «Гранит-4»: 3 (лыжи), лыжи — зелёный, маячок — сзади
+Realistic 3D illustration of a fictional arctic ice-measuring robot on skis, seen from the side and facing right, in a flat sea ice setting. It has exactly 3 clearly visible, separate skis. Its skis are bright green; all other parts of the device are neutral light grey and white. A clearly visible signal beacon is mounted on the rear (the left side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_07.png — «Дельта»: 4 (отсеки для посылок), крышка — фиолетовый, камера — сверху
+Realistic 3D illustration of a fictional city delivery robot, seen from the side and facing right, in a city sidewalk setting. It has exactly 4 clearly visible, separate parcel compartments (visible doors). Its lid is bright purple; all other parts of the device are neutral light grey and white. A clearly visible camera is mounted on the top of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_08.png — «Зенит»: 8 (солнечные панели), корпус — чёрный, телескоп — спереди
+Realistic 3D illustration of a fictional weather satellite, seen from the side and facing right, in a space with Earth in the background setting. It has exactly 8 clearly visible, separate solar panels. Its body is bright black; all other parts of the device are neutral light grey and white. A clearly visible telescope is mounted on the front (the right side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_09.png — «Ирис»: 2 (антенны), антенны — белый, датчик дыма — сзади
+Realistic 3D illustration of a fictional forest fire-watch robot, seen from the side and facing right, in a pine forest setting. It has exactly 2 clearly visible, separate antennas. Its antennas are bright white; all other parts of the device are neutral light grey and white. A clearly visible smoke sensor is mounted on the rear (the left side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_10.png — «Каскад»: 6 (ноги), корпус — жёлтый, дальномер — снизу
+Realistic 3D illustration of a fictional six-legged cave robot, seen from the side and facing right, in a rocky cave setting. It has exactly 6 clearly visible, separate legs. Its body is bright yellow; all other parts of the device are neutral light grey and white. A clearly visible laser rangefinder is mounted on the underside (bottom) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_11.png — «Мираж»: 5 (опоры), опоры — фиолетовый, двигатель — сверху
+Realistic 3D illustration of a fictional asteroid lander probe, seen from the side and facing right, in a dark rocky asteroid surface setting. It has exactly 5 clearly visible, separate landing legs. Its landing legs are bright purple; all other parts of the device are neutral light grey and white. A clearly visible engine nozzle is mounted on the top of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_12.png — «Нова»: 7 (распылители), корпус — голубой, камера — спереди
+Realistic 3D illustration of a fictional farm field robot, seen from the side and facing right, in a green crop field setting. It has exactly 7 clearly visible, separate spray nozzles. Its body is bright light blue (sky blue); all other parts of the device are neutral light grey and white. A clearly visible camera is mounted on the front (the right side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_13.png — «Оникс»: 2 (буры), буры — оранжевый, антенна — сверху
+Realistic 3D illustration of a fictional ice-drilling robot, seen from the side and facing right, in a icy surface of Jupiter's moon Europa setting. It has exactly 2 clearly visible, separate drills. Its drills are bright orange; all other parts of the device are neutral light grey and white. A clearly visible antenna is mounted on the top of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_14.png — «Пульсар»: 5 (поплавки), поплавки — розовый, гидролокатор — снизу
+Realistic 3D illustration of a fictional floating ocean weather station, seen from the side and facing right, in a open ocean waves setting. It has exactly 5 clearly visible, separate floats. Its floats are bright pink; all other parts of the device are neutral light grey and white. A clearly visible sonar unit is mounted on the underside (bottom) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_15.png — «Сапфир»: 4 (гусеницы), гусеницы — белый, микрофон — спереди
+Realistic 3D illustration of a fictional tracked rescue robot, seen from the side and facing right, in a collapsed building rubble setting. It has exactly 4 clearly visible, separate track units. Its tracks are bright white; all other parts of the device are neutral light grey and white. A clearly visible microphone is mounted on the front (the right side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_16.png — «Факел»: 7 (датчики газа), корпус — зелёный, вентилятор — сзади
+Realistic 3D illustration of a fictional mine inspection robot, seen from the side and facing right, in a underground mine tunnel setting. It has exactly 7 clearly visible, separate gas sensors. Its body is bright green; all other parts of the device are neutral light grey and white. A clearly visible fan is mounted on the rear (the left side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_17.png — «Эхо»: 6 (двигатели), оболочка — коричневый, антенна — сзади
+Realistic 3D illustration of a fictional airship, seen from the side and facing right, in a yellowish clouds of Venus setting. It has exactly 6 clearly visible, separate propeller engines. Its envelope (balloon) is bright brown; all other parts of the device are neutral light grey and white. A clearly visible antenna is mounted on the rear (the left side of the image) of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
+picture_18.png — «Альтаир»: 8 (захваты), захваты — синий, лебёдка — сверху
+Realistic 3D illustration of a fictional cliff-climbing robot, seen from the side and facing right, in a vertical rock cliff setting. It has exactly 8 clearly visible, separate gripper claws. Its gripper claws are bright dark blue; all other parts of the device are neutral light grey and white. A clearly visible winch is mounted on the top of the device. The whole device is fully in frame and fills about 60% of the image. Simple, uncluttered background, soft even lighting. No text, no letters, no numbers, no logos, no labels. Aspect ratio 4:3.
+
